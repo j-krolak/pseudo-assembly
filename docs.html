@@ -5,38 +5,32 @@
     <link rel="icon" type="image/svg+xml" href="/pseudo-assembly/pasm.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>pseudo assembly</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <link rel="stylesheet" crossorigin href="/pseudo-assembly/assets/style-B2p8DRwC.css">
+    <link rel="stylesheet" crossorigin href="/pseudo-assembly/assets/style-C98LDksJ.css">
   </head>
   <body class="font-mono">
-    <nav
-      class="absolute top-0 right-0 left-0 z-100 px-12 py-6 flex flex-row justify-between items-center"
-    >
-      <a href="/pseudo-assembly/">
-        <h1 class="text-xl">pseudo assembly</h1>
-      </a>
-      <div class="flex items-center gap-4 text-xl">
-        <a href="/pseudo-assembly/">playground</a>
-        <a href="/pseudo-assembly/tutorial">tutorial</a>
-        <a href="/pseudo-assembly/docs">docs</a>
-        <a href="https://github.com/j-krolak/pseudo-assembly">
-          <img
-            src="/pseudo-assembly/github-mark-white.svg"
-            alt="GitHub"
-            width="20"
-            height="20"
-          />
+    <div class="page-shell">
+      <div class="page-bg-grid" aria-hidden="true"></div>
+      <div class="page-bg-vignette" aria-hidden="true"></div>
+      <nav class="site-nav">
+        <a href="/pseudo-assembly/">
+          <h1 class="text-xl">pseudo assembly</h1>
         </a>
-      </div>
-    </nav>
-    <div class="relative min-h-screen w-full bg-black px-12 py-24">
-      <div
-        class="z-0 absolute inset-0 [background-size:40px_40px] [background-image:linear-gradient(to_right,#262626_1px,transparent_1px),linear-gradient(to_bottom,#262626_1px,transparent_1px)]"
-      ></div>
-      <div
-        class="z-0 pointer-events-none absolute inset-0 flex items-center justify-center bg-white [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)] dark:bg-black"
-      ></div>
-      <div class="relative z-10 flex-1 space-y-8">
+        <div class="flex items-center gap-4 text-xl">
+          <a href="/pseudo-assembly/">playground</a>
+          <a href="/pseudo-assembly/tutorial">tutorial</a>
+          <a href="/pseudo-assembly/docs">docs</a>
+          <a href="https://github.com/j-krolak/pseudo-assembly">
+            <img
+              src="/pseudo-assembly/github-mark-white.svg"
+              alt="GitHub"
+              width="20"
+              height="20"
+            />
+          </a>
+        </div>
+      </nav>
+      <main class="relative z-10 flex-1 px-4 sm:px-8 lg:px-12 pb-12 pt-4">
+        <div class="space-y-8">
         <section class="panel p-6">
           <h2
             class="text-3xl font-bold mb-6 text-white"
@@ -77,7 +71,8 @@
           >
             Register-Memory Instructions
           </h2>
-          <table class="w-full border-collapse [table-layout:fixed]">
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-[640px] border-collapse [table-layout:fixed]">
             <colgroup>
               <col class="w-[6%]" />
               <col class="w-[8%]" />
@@ -175,6 +170,7 @@
               </tr>
             </tbody>
           </table>
+          </div>
           <p class="text-xs text-gray-500 mt-2">
             * Not from the lectures - this interpreter's own convention. See
             <a href="#advanced" class="underline hover:text-white">Advanced</a>.
@@ -188,7 +184,8 @@
           >
             Register-Register Instructions
           </h2>
-          <table class="w-full border-collapse [table-layout:fixed]">
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-[640px] border-collapse [table-layout:fixed]">
             <colgroup>
               <col class="w-[6%]" />
               <col class="w-[8%]" />
@@ -266,6 +263,7 @@
               </tr>
             </tbody>
           </table>
+          </div>
           <p class="text-xs text-gray-500 mt-2">
             * Not from the lectures - this interpreter's own convention. See
             <a href="#advanced" class="underline hover:text-white">Advanced</a>.
@@ -279,7 +277,8 @@
           >
             Jump Instructions
           </h2>
-          <table class="w-full border-collapse [table-layout:fixed]">
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-[640px] border-collapse [table-layout:fixed]">
             <colgroup>
               <col class="w-[6%]" />
               <col class="w-[8%]" />
@@ -335,6 +334,7 @@
               </tr>
             </tbody>
           </table>
+          </div>
           <p class="text-xs text-gray-500 mt-2">
             * Not from the lectures - this interpreter's own convention. See
             <a href="#advanced" class="underline hover:text-white">Advanced</a>.
@@ -364,7 +364,8 @@
             must all come before any executable instruction; the interpreter
             rejects a DC/DS that appears after one.
           </p>
-          <table class="w-full border-collapse [table-layout:fixed]">
+          <div class="overflow-x-auto">
+            <table class="w-full min-w-[640px] border-collapse [table-layout:fixed]">
             <colgroup>
               <col class="w-[10%]" />
               <col class="w-[20%]" />
@@ -419,6 +420,7 @@
               </tr>
             </tbody>
           </table>
+          </div>
         </section>
 
         <!-- Addressing Modes -->
@@ -789,7 +791,8 @@
             </p>
           </div>
         </section>
-      </div>
+        </div>
+      </main>
     </div>
   </body>
 </html>
